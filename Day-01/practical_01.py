@@ -6,6 +6,7 @@ products = [
     {"name": "Headphone", "price": 2000, "quantity": 10},
     {"name": "keyboard", "price": 1500, "quantity": 4},
     {"name": "Mouse", "price": 500, "quantity": 8},
+    {"name": "Monitor", "price": 12000, "quantity": 3},
 ]
 
 total_sales = 0
